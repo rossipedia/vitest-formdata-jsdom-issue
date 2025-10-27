@@ -1,0 +1,20 @@
+{
+  "name": "vitest-formdata-jsdom-issue",
+  "version": "1.0.0",
+  "description": "",
+  "type": "module",
+  "scripts": {
+    "test": "vitest run",
+    "manual": "node manual.ts"
+  },
+  "keywords": [],
+  "author": "Bryan Ross <git@rossipedia.com>",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/jsdom": "^27.0.0",
+    "@types/node": "^24.8.1",
+    "jsdom": "^27.0.1",
+    "typescript": "^5.9.2",
+    "vitest": "^4.0.3"
+  }
+}
